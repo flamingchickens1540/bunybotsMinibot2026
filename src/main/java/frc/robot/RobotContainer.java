@@ -6,6 +6,7 @@ package frc.robot;
 
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import edu.wpi.first.wpilibj2.command.button.Trigger;
+import frc.robot.subsystems.Arm;
 import frc.robot.subsystems.DriveTrain;
 
 /**
@@ -15,6 +16,7 @@ import frc.robot.subsystems.DriveTrain;
  * subsystems, commands, and trigger mappings) should be declared here.
  */
 public class RobotContainer {
+  private final Arm arm = new Arm();
   private final DriveTrain driveTrain = new DriveTrain();
 
 
@@ -39,6 +41,8 @@ public class RobotContainer {
    */
   private void configureBindings() {
     driveTrain.setDefaultCommand(driveTrain.drive(controller::getRightY, controller::getRightX));
+    controller.x().whileTrue(arm.rise());
+    controller.y().whileTrue(arm.fall());
 
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling o
