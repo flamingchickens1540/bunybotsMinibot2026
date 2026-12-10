@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b965af07-2787-4716-995e-69af722a4a55" name="Changes" comment="" />
+    <list default="true" id="b965af07-2787-4716-995e-69af722a4a55" name="Changes" comment="coconut">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,7 +26,7 @@
             <expand>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
               </path>
             </expand>
             <select />
@@ -48,12 +51,71 @@
     &quot;assignee&quot;: &quot;MiloGrim&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/flamingchickens1540/BunnyBots-2026-Mini-Bot.git&quot;,
-    &quot;accountId&quot;: &quot;fbe8dd22-ebbc-44ff-b86f-6334d961b165&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/flamingchickens1540/bunybotsMinibot2026.git",
+    "accountId": "a6bfb198-ff34-40be-99ac-5944610da72e"
   }
-}</component>
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.845460569552032E-19" />
+      <entry key="MS500" value="2.173036458136531E-4" />
+      <entry key="S2" value="0.1215111422352483" />
+      <entry key="S5" value="0.46446840875896284" />
+      <entry key="S10" value="0.9125376051532808" />
+      <entry key="S30" value="1.8730879152481406" />
+      <entry key="S60" value="2.348524691630847" />
+      <entry key="M2" value="2.648319944017476" />
+      <entry key="M5" value="2.8525139450407466" />
+      <entry key="M10" value="2.9250683266970143" />
+      <entry key="M15" value="2.949777331830754" />
+      <entry key="M30" value="2.97475352223326" />
+      <entry key="H1" value="2.9873614689277384" />
+      <entry key="H2" value="3.0486974281076256" />
+      <entry key="H4" value="5.996549554161782" />
+      <entry key="D1" value="87.16304200111631" />
+      <entry key="W1" value="152.09147890915088" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000036289941294" />
+      <entry key="S2" value="1.0452478722330005" />
+      <entry key="S5" value="1.3947580993171773" />
+      <entry key="S10" value="1.9965356148011697" />
+      <entry key="S30" value="3.0476344900476557" />
+      <entry key="S60" value="3.574100737723813" />
+      <entry key="M2" value="4.047880588635252" />
+      <entry key="M5" value="4.525223398366626" />
+      <entry key="M10" value="4.742197676193934" />
+      <entry key="M15" value="4.823153730681629" />
+      <entry key="M30" value="4.908967012924178" />
+      <entry key="H1" value="4.953813831694683" />
+      <entry key="H2" value="4.995232066481787" />
+      <entry key="H4" value="5.977665928063067" />
+      <entry key="D1" value="32.292013084092915" />
+      <entry key="W1" value="53.20579592043068" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.135157310741127E-16" />
+      <entry key="MS500" value="0.0011875753122148971" />
+      <entry key="S2" value="0.3026964427433782" />
+      <entry key="S5" value="1.1445578313392053" />
+      <entry key="S10" value="2.2892954589927497" />
+      <entry key="S30" value="4.544569234525695" />
+      <entry key="S60" value="5.6882750740429495" />
+      <entry key="M2" value="6.55785379777878" />
+      <entry key="M5" value="7.313826206523104" />
+      <entry key="M10" value="7.633357277627062" />
+      <entry key="M15" value="7.749838921223576" />
+      <entry key="M30" value="7.871916570144744" />
+      <entry key="H1" value="7.935205898299383" />
+      <entry key="H2" value="8.040910641804953" />
+      <entry key="H4" value="11.972253877905166" />
+      <entry key="D1" value="119.45269114042222" />
+      <entry key="W1" value="205.29670526792486" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
@@ -63,19 +125,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;BunnyBotB-tom-dev&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "BunnyBotB-tom-dev",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="WPILib" />
@@ -109,5 +178,9 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="coconut" />
+    <option name="LAST_COMMIT_MESSAGE" value="coconut" />
   </component>
 </project>

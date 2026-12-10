@@ -23,7 +23,7 @@ public class RobotContainer {
   private final Elevator elevator = new Elevator();
 
   // Replace with CommandPS4Controller or CommandJoystick if needed
-  private final CommandXboxController bob =
+  private final CommandXboxController controller =
           new CommandXboxController(OperatorConstants.kDriverControllerPort);
 
   /**
@@ -47,11 +47,12 @@ public class RobotContainer {
     // Schedule `ExampleCommand` when `exampleCondition` changes to `true`
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling on release.
-    bob.a().whileTrue(elevator.elevate(Elevator.ElevatorProvince.STOW));
+    controller.a().whileTrue(elevator.elevate(Elevator.ElevatorProvince.STOW));
+    controller.b().whileTrue(elevator.elevate(Elevator.ElevatorProvince.PICKUP));
     driveTrain.setDefaultCommand(
             driveTrain.Drive(
-                    bob::getRightY,
-                    bob::getLeftX
+                    controller::getRightY,
+                    controller::getLeftX
             )
     );
   }
