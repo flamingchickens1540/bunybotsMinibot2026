@@ -5,8 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b965af07-2787-4716-995e-69af722a4a55" name="Changes" comment="coconut">
+      <change afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Rango.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Elevator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Elevator.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,12 +23,26 @@
   <component name="ExternalProjectsManager">
     <system id="GRADLE">
       <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
         <projects_view>
           <tree_state>
             <expand>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="build" type="c8890929:TasksNode$1" />
               </path>
             </expand>
             <select />
@@ -51,69 +67,69 @@
     &quot;assignee&quot;: &quot;MiloGrim&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/flamingchickens1540/bunybotsMinibot2026.git",
-    "accountId": "a6bfb198-ff34-40be-99ac-5944610da72e"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/flamingchickens1540/bunybotsMinibot2026.git&quot;,
+    &quot;accountId&quot;: &quot;a6bfb198-ff34-40be-99ac-5944610da72e&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.845460569552032E-19" />
-      <entry key="MS500" value="2.173036458136531E-4" />
-      <entry key="S2" value="0.1215111422352483" />
-      <entry key="S5" value="0.46446840875896284" />
-      <entry key="S10" value="0.9125376051532808" />
-      <entry key="S30" value="1.8730879152481406" />
-      <entry key="S60" value="2.348524691630847" />
-      <entry key="M2" value="2.648319944017476" />
-      <entry key="M5" value="2.8525139450407466" />
-      <entry key="M10" value="2.9250683266970143" />
-      <entry key="M15" value="2.949777331830754" />
-      <entry key="M30" value="2.97475352223326" />
-      <entry key="H1" value="2.9873614689277384" />
-      <entry key="H2" value="3.0486974281076256" />
-      <entry key="H4" value="5.996549554161782" />
-      <entry key="D1" value="87.16304200111631" />
-      <entry key="W1" value="152.09147890915088" />
+      <entry key="MS100" value="1.0088515451634739" />
+      <entry key="MS500" value="1.450413918458775" />
+      <entry key="S2" value="2.4715112085704583" />
+      <entry key="S5" value="3.872438666861137" />
+      <entry key="S10" value="5.643064445230285" />
+      <entry key="S30" value="8.935994213008698" />
+      <entry key="S60" value="10.966468646767106" />
+      <entry key="M2" value="12.59524965160617" />
+      <entry key="M5" value="13.917171441176576" />
+      <entry key="M10" value="14.435476263270292" />
+      <entry key="M15" value="14.618268535650781" />
+      <entry key="M30" value="14.806378398545307" />
+      <entry key="H1" value="14.902506211296828" />
+      <entry key="H2" value="15.005684734925985" />
+      <entry key="H4" value="17.96382873215956" />
+      <entry key="D1" value="99.10617734709567" />
+      <entry key="W1" value="164.07747731315706" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000036289941294" />
-      <entry key="S2" value="1.0452478722330005" />
-      <entry key="S5" value="1.3947580993171773" />
-      <entry key="S10" value="1.9965356148011697" />
-      <entry key="S30" value="3.0476344900476557" />
-      <entry key="S60" value="3.574100737723813" />
-      <entry key="M2" value="4.047880588635252" />
-      <entry key="M5" value="4.525223398366626" />
-      <entry key="M10" value="4.742197676193934" />
-      <entry key="M15" value="4.823153730681629" />
-      <entry key="M30" value="4.908967012924178" />
-      <entry key="H1" value="4.953813831694683" />
-      <entry key="H2" value="4.995232066481787" />
-      <entry key="H4" value="5.977665928063067" />
-      <entry key="D1" value="32.292013084092915" />
-      <entry key="W1" value="53.20579592043068" />
+      <entry key="MS100" value="3.358863840487205E-56" />
+      <entry key="MS500" value="8.039674756582186E-12" />
+      <entry key="S2" value="0.0016838741127223745" />
+      <entry key="S5" value="0.07774295849638668" />
+      <entry key="S10" value="0.28715806678800904" />
+      <entry key="S30" value="1.1448277025302966" />
+      <entry key="S60" value="2.2436569184556348" />
+      <entry key="M2" value="3.4642910625435386" />
+      <entry key="M5" value="4.728841680290368" />
+      <entry key="M10" value="5.3076671040152625" />
+      <entry key="M15" value="5.524470980074981" />
+      <entry key="M30" value="5.7548670952767615" />
+      <entry key="H1" value="5.875522030790102" />
+      <entry key="H2" value="5.95562885466865" />
+      <entry key="H4" value="6.95410074443828" />
+      <entry key="D1" value="33.27141423829123" />
+      <entry key="W1" value="54.20095977504761" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.135157310741127E-16" />
-      <entry key="MS500" value="0.0011875753122148971" />
-      <entry key="S2" value="0.3026964427433782" />
-      <entry key="S5" value="1.1445578313392053" />
-      <entry key="S10" value="2.2892954589927497" />
-      <entry key="S30" value="4.544569234525695" />
-      <entry key="S60" value="5.6882750740429495" />
-      <entry key="M2" value="6.55785379777878" />
-      <entry key="M5" value="7.313826206523104" />
-      <entry key="M10" value="7.633357277627062" />
-      <entry key="M15" value="7.749838921223576" />
-      <entry key="M30" value="7.871916570144744" />
-      <entry key="H1" value="7.935205898299383" />
-      <entry key="H2" value="8.040910641804953" />
-      <entry key="H4" value="11.972253877905166" />
-      <entry key="D1" value="119.45269114042222" />
-      <entry key="W1" value="205.29670526792486" />
+      <entry key="MS100" value="0.2807461392530467" />
+      <entry key="MS500" value="1.0946935217486846" />
+      <entry key="S2" value="2.0059206920137154" />
+      <entry key="S5" value="3.5084264927849125" />
+      <entry key="S10" value="5.560797099951151" />
+      <entry key="S30" value="9.821957661191375" />
+      <entry key="S60" value="13.000135727137414" />
+      <entry key="M2" value="15.908608707985252" />
+      <entry key="M5" value="18.565981437938532" />
+      <entry key="M10" value="19.698535594316542" />
+      <entry key="M15" value="20.111845586084154" />
+      <entry key="M30" value="20.545182152502562" />
+      <entry key="H1" value="20.76983469002076" />
+      <entry key="H2" value="20.957158536194463" />
+      <entry key="H4" value="24.915395293533024" />
+      <entry key="D1" value="132.37513239954657" />
+      <entry key="W1" value="218.27785375668532" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,7 +149,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "BunnyBotB-tom-dev",
+    "git-widget-placeholder": "MiniBotB-tom-dev",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot",

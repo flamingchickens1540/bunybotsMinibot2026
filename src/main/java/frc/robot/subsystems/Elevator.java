@@ -35,3 +35,12 @@ public enum ElevatorProvince{
         System.out.println(encoder.getPosition());
     }
 }
+
+
+
+
+
+
+
+
+//heyo its me bong, i make file virus rah
