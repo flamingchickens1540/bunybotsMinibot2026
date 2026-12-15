@@ -41,8 +41,7 @@ public class RobotContainer {
    */
   private void configureBindings() {
     driveTrain.setDefaultCommand(driveTrain.drive(controller::getRightY, controller::getRightX));
-    controller.x().whileTrue(arm.rise());
-    controller.y().whileTrue(arm.fall());
+    arm.setDefaultCommand(arm.doStuff(controller::getLeftY));
 
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling o
