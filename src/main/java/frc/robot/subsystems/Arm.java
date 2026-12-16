@@ -23,15 +23,18 @@ public class Arm extends SubsystemBase {
 
     public Command doStuff(DoubleSupplier lefty) {
         return Commands.run(() -> {
-            if (lefty.getAsDouble() > .2){
-                arm.set(TalonSRXControlMode.PercentOutput, lefty.getAsDouble());
+            if (lefty.getAsDouble() > .2||lefty.getAsDouble() < -.2) {
+                arm.set(TalonSRXControlMode.PercentOutput, lefty.getAsDouble()/3);
+            }
+            else {
+                arm.set(TalonSRXControlMode.PercentOutput, 0);
             }
         },this);
     }
 
     public Arm() {
         TalonSRXConfiguration config = new TalonSRXConfiguration();
-        config.continuousCurrentLimit = 5;
+        config.continuousCurrentLimit = 2;
         arm.configAllSettings(config);
     }
 }
