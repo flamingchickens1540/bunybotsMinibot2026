@@ -14,7 +14,7 @@ import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 
 public class Elevator extends SubsystemBase {
-    private final SparkMax motor = new SparkMax(204, SparkLowLevel.MotorType.kBrushless);
+    private final SparkMax motor = new SparkMax(11, SparkLowLevel.MotorType.kBrushless);
     private final ProfiledPIDController pidController = new ProfiledPIDController(4.92,0.00,0.00, new TrapezoidProfile.Constraints(5, 2));
     private final RelativeEncoder encoder = motor.getEncoder();
     public Command elevate(ElevatorProvince targetPos){
