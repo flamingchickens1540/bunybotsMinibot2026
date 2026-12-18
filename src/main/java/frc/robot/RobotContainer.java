@@ -26,6 +26,9 @@ public class RobotContainer {
   private final CommandXboxController controller =
           new CommandXboxController(0);
 
+  private final CommandXboxController copilotController =
+          new CommandXboxController(1);
+
   /** The container for the robot. Contains subsystems, OI devices, and commands. */
   public RobotContainer() {
     // Configure the trigger bindings
@@ -45,7 +48,7 @@ public class RobotContainer {
     driveTrain.setDefaultCommand(driveTrain.drive(controller::getRightY, controller::getRightX));
     arm.setDefaultCommand(arm.doStuff(controller::getLeftY));
     controller.x().whileTrue(grabber.grab());
-    controller.b().whileTrue(grabber.letGo());
+     controller.b().whileTrue(grabber.letGo());
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling o
   }

@@ -19,17 +19,20 @@ public class Grabber extends SubsystemBase {
 
     public Command grab() {
         return Commands.run(() -> {
-            grabber.set(-.5);
-        }, this);
+            grabber.set(-.25);
+        }, this)
+                .finallyDo(() -> grabber.set(0));
     }
     public Command letGo() {
         return Commands.run(() -> {
-            grabber.set(.5);
-        }, this);
+            grabber.set(.25);
+        }, this)
+                .finallyDo(() -> grabber.set(0));
     }
     public Grabber() {
         SparkBaseConfig config = new SparkMaxConfig();
         config.smartCurrentLimit(4);
+        config.idleMode(SparkBaseConfig.IdleMode.kBrake);
         grabber.configure(config, ResetMode.kNoResetSafeParameters, PersistMode.kNoPersistParameters);
     }
 

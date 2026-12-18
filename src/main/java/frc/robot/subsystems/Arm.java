@@ -1,4 +1,5 @@
 package frc.robot.subsystems;
+import com.ctre.phoenix.motorcontrol.NeutralMode;
 import com.ctre.phoenix.motorcontrol.TalonSRXControlMode;
 import com.ctre.phoenix.motorcontrol.can.TalonSRX;
 import com.ctre.phoenix.motorcontrol.can.TalonSRXConfiguration;
@@ -36,5 +37,6 @@ public class Arm extends SubsystemBase {
         TalonSRXConfiguration config = new TalonSRXConfiguration();
         config.continuousCurrentLimit = 2;
         arm.configAllSettings(config);
+        arm.setNeutralMode(NeutralMode.Brake);
     }
 }
