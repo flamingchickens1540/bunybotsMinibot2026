@@ -5,26 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b965af07-2787-4716-995e-69af722a4a55" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/checksums/checksums.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/checksums/md5-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/checksums/md5-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/checksums/sha1-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/executionHistory/executionHistory.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/executionHistory/executionHistory.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/8.11/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/fileHashes/resourceHashesCache.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/file-system.probe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/debug/debug_info.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/debug/debug_info.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/debug/roborio.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/debug/roborio.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/tmp/jar/MANIFEST.MF" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/jar/MANIFEST.MF" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/RobotContainer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Grabber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Grabber.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,22 +28,22 @@
             <expand>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
                 <item name="build" type="c8890929:TasksNode$1" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="bunybotsMinibot2026" type="f1a62948:ProjectNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
                 <item name="deployutils" type="c8890929:TasksNode$1" />
               </path>
@@ -105,61 +86,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.7412585865058794E-26" />
-      <entry key="MS500" value="7.049735357890486E-6" />
-      <entry key="S2" value="0.05303085689721785" />
-      <entry key="S5" value="0.4102556226598084" />
-      <entry key="S10" value="1.0245620998180365" />
-      <entry key="S30" value="3.0089985972801583" />
-      <entry key="S60" value="6.2486713268840965" />
-      <entry key="M2" value="12.14198870764226" />
-      <entry key="M5" value="23.242076365354766" />
-      <entry key="M10" value="31.569424234592528" />
-      <entry key="M15" value="35.483018615116585" />
-      <entry key="M30" value="40.21940617863137" />
-      <entry key="H1" value="42.96295457713849" />
-      <entry key="H2" value="44.44252069587661" />
-      <entry key="H4" value="45.21122081262096" />
-      <entry key="D1" value="45.867116107368105" />
-      <entry key="W1" value="45.98098144543872" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.846223197285951E-104" />
+      <entry key="S2" value="2.384122258062927E-26" />
+      <entry key="S5" value="1.1027448250397923E-10" />
+      <entry key="S10" value="2.0249561559857143E-5" />
+      <entry key="S30" value="0.08018832069944937" />
+      <entry key="S60" value="0.8576502723130711" />
+      <entry key="M2" value="4.163317880442401" />
+      <entry key="M5" value="15.4736713559225" />
+      <entry key="M10" value="26.916586843314214" />
+      <entry key="M15" value="32.963198959942446" />
+      <entry key="M30" value="40.78106367735511" />
+      <entry key="H1" value="45.542204492523176" />
+      <entry key="H2" value="48.17706187766269" />
+      <entry key="H4" value="49.564084445831284" />
+      <entry key="D1" value="50.75720259740766" />
+      <entry key="W1" value="50.96522837494405" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000001928904" />
-      <entry key="S5" value="1.0001300549421699" />
-      <entry key="S10" value="1.0114431898338228" />
-      <entry key="S30" value="1.2787404983903397" />
-      <entry key="S60" value="1.8155645907995455" />
-      <entry key="M2" value="2.70208772760306" />
-      <entry key="M5" value="4.278169818776967" />
-      <entry key="M10" value="5.349849395808733" />
-      <entry key="M15" value="5.820847758630371" />
-      <entry key="M30" value="6.366346705439739" />
-      <entry key="H1" value="6.671203757093599" />
-      <entry key="H2" value="6.8324813526864165" />
-      <entry key="H4" value="6.915443905589684" />
-      <entry key="D1" value="6.985795212709865" />
-      <entry key="W1" value="6.997967980234329" />
+      <entry key="MS500" value="1.0000251712925314" />
+      <entry key="S2" value="1.0792401302511172" />
+      <entry key="S5" value="1.5887827828556933" />
+      <entry key="S10" value="2.4130667115347118" />
+      <entry key="S30" value="3.775843324758757" />
+      <entry key="S60" value="4.395268401490235" />
+      <entry key="M2" value="5.182694294787627" />
+      <entry key="M5" value="7.097945770599665" />
+      <entry key="M10" value="8.801137625319276" />
+      <entry key="M15" value="9.64533131731504" />
+      <entry key="M30" value="10.692699068396447" />
+      <entry key="H1" value="11.309696722011907" />
+      <entry key="H2" value="11.645102852235398" />
+      <entry key="H4" value="11.820037965043568" />
+      <entry key="D1" value="11.969650482505235" />
+      <entry key="W1" value="11.995655550555874" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.77457511556182E-26" />
-      <entry key="MS500" value="9.286130715942394E-6" />
-      <entry key="S2" value="0.06936523358497675" />
-      <entry key="S5" value="0.5660077293136044" />
-      <entry key="S10" value="1.3857222560963864" />
-      <entry key="S30" value="3.8211367075549876" />
-      <entry key="S60" value="7.619093247274506" />
-      <entry key="M2" value="14.458524277100269" />
-      <entry key="M5" value="27.27361854269535" />
-      <entry key="M10" value="36.76851070921355" />
-      <entry key="M15" value="41.195576489873886" />
-      <entry key="M30" value="46.5271499201561" />
-      <entry key="H1" value="49.60361732199081" />
-      <entry key="H2" value="51.25940412074299" />
-      <entry key="H4" value="52.118781573269345" />
-      <entry key="D1" value="52.85158556682714" />
-      <entry key="W1" value="52.978759738321806" />
+      <entry key="MS100" value="1.230837645297434E-5" />
+      <entry key="MS500" value="0.10424237610355643" />
+      <entry key="S2" value="0.603337621548068" />
+      <entry key="S5" value="1.2187486363571207" />
+      <entry key="S10" value="2.0826495947340966" />
+      <entry key="S30" value="3.659593434417327" />
+      <entry key="S60" value="5.118830754463424" />
+      <entry key="M2" value="9.204982727623351" />
+      <entry key="M5" value="22.414817748143182" />
+      <entry key="M10" value="35.594494576069295" />
+      <entry key="M15" value="42.511763809967704" />
+      <entry key="M30" value="51.416381665561005" />
+      <entry key="H1" value="56.820573274171686" />
+      <entry key="H2" value="59.80578541804533" />
+      <entry key="H4" value="61.375746385663184" />
+      <entry key="D1" value="62.725430524957595" />
+      <entry key="W1" value="62.96068004426859" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -171,22 +152,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Gradle.BunnyBots 2026 Mini Bot [build].executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.BunnyBots 2026 Mini Bot [deploy].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;MiniBotB&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.BunnyBots 2026 Mini Bot [build].executor": "Run",
+    "Gradle.BunnyBots 2026 Mini Bot [deploy].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "MiniBotA",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -211,8 +192,11 @@
       </ExternalSystemSettings>
       <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
       <DebugAllEnabled>false</DebugAllEnabled>
       <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
     <configuration name="BunnyBots 2026 Mini Bot [deploy]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
@@ -233,8 +217,11 @@
       </ExternalSystemSettings>
       <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
       <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
       <DebugAllEnabled>false</DebugAllEnabled>
       <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
       <method v="2" />
     </configuration>
     <recent_temporary>
