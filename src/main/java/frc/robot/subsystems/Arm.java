@@ -28,7 +28,7 @@ public class Arm extends SubsystemBase {
                 arm.set(TalonSRXControlMode.PercentOutput, lefty.getAsDouble()/3);
             }
             else {
-                arm.set(TalonSRXControlMode.PercentOutput, 0);
+                arm.set(TalonSRXControlMode.PercentOutput, -0.1);
             }
         },this);
     }

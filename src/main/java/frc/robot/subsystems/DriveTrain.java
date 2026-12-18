@@ -13,7 +13,7 @@ public class DriveTrain extends SubsystemBase {
     private final TalonSRX leftMotor = new TalonSRX(1);
     private final TalonSRX rightMotor = new TalonSRX(2);
 
-    public Command drive(DoubleSupplier righty, DoubleSupplier rightx) {
+    public Command drive(DoubleSupplier lefty, DoubleSupplier rightx) {
         return Commands.run(() -> {
             double speedLeft = 0.0;
             double speedRight = 0.0;
@@ -21,9 +21,9 @@ public class DriveTrain extends SubsystemBase {
                 speedLeft -= rightx.getAsDouble();
                 speedRight -= rightx.getAsDouble();
             }
-            if ((righty.getAsDouble() > .2 || righty.getAsDouble() < .2)) {
-                speedLeft += righty.getAsDouble();
-                speedRight -= righty.getAsDouble();
+            if ((lefty.getAsDouble() > .2 || lefty.getAsDouble() < .2)) {
+                speedLeft += lefty.getAsDouble();
+                speedRight -= lefty.getAsDouble();
             }
             leftMotor.set(TalonSRXControlMode.PercentOutput, speedLeft);
             rightMotor.set(TalonSRXControlMode.PercentOutput, speedRight);

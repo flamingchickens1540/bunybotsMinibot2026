@@ -20,8 +20,8 @@ public class Grabber extends SubsystemBase {
     public Command grab() {
         return Commands.run(() -> {
             grabber.set(-.25);
-        }, this)
-                .finallyDo(() -> grabber.set(0));
+        }, this);
+
     }
     public Command letGo() {
         return Commands.run(() -> {
