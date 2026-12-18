@@ -19,13 +19,14 @@ public class Grabber extends SubsystemBase {
 
     public Command grab() {
         return Commands.run(() -> {
-            grabber.set(-.25);
-        }, this);
+            grabber.set(.25);
+        }, this)
+                .finallyDo(() -> grabber.set(.08));
 
     }
     public Command letGo() {
         return Commands.run(() -> {
-            grabber.set(.25);
+            grabber.set(-.25);
         }, this)
                 .finallyDo(() -> grabber.set(0));
     }

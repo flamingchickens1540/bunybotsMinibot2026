@@ -12,11 +12,10 @@
       <change beforePath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/fileHashes/fileHashes.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/8.11/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/8.11/fileHashes/resourceHashesCache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/debug/debug_info.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/debug/debug_info.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/debug/roborio.json" beforeDir="false" afterPath="$PROJECT_DIR$/build/debug/roborio.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/DriveTrain.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/DriveTrain.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Arm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Arm.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Grabber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/frc/robot/subsystems/Grabber.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -59,6 +58,18 @@
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
                 <item name="deployutils" type="c8890929:TasksNode$1" />
               </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="documentation" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BunnyBots 2026 Mini Bot" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="gradlerio" type="c8890929:TasksNode$1" />
+              </path>
             </expand>
             <select />
           </tree_state>
@@ -99,60 +110,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000008610613738" />
-      <entry key="S2" value="1.0367404717955893" />
-      <entry key="S5" value="1.387016712337159" />
-      <entry key="S10" value="1.949489744875104" />
-      <entry key="S30" value="2.956873648666871" />
-      <entry key="S60" value="3.604003357890339" />
-      <entry key="M2" value="5.694701560894703" />
-      <entry key="M5" value="15.44068554420058" />
-      <entry key="M10" value="27.211549411645485" />
-      <entry key="M15" value="33.876987737602676" />
-      <entry key="M30" value="42.83175089737595" />
-      <entry key="H1" value="48.442048905002416" />
-      <entry key="H2" value="51.591999720451696" />
-      <entry key="H4" value="53.262310711221595" />
-      <entry key="D1" value="54.7055788243974" />
-      <entry key="W1" value="54.95782042830226" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000000198" />
+      <entry key="S60" value="1.0000002832057886" />
+      <entry key="M2" value="1.0015672134124023" />
+      <entry key="M5" value="1.5681970053066057" />
+      <entry key="M10" value="6.230592287243395" />
+      <entry key="M15" value="12.335015718368627" />
+      <entry key="M30" value="25.983067342647754" />
+      <entry key="H1" value="38.32557344498615" />
+      <entry key="H2" value="46.69518229980289" />
+      <entry key="H4" value="51.57927702530007" />
+      <entry key="D1" value="56.05679675336774" />
+      <entry key="W1" value="56.86424906624064" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.1924919193494085E-76" />
-      <entry key="S2" value="1.313257389318932E-19" />
-      <entry key="S5" value="4.316753321461971E-8" />
-      <entry key="S10" value="3.977550314834796E-4" />
-      <entry key="S30" value="0.20702815724919738" />
-      <entry key="S60" value="1.0291842381896152" />
-      <entry key="M2" value="2.507895609794644" />
-      <entry key="M5" value="5.30926279156087" />
-      <entry key="M10" value="7.6118388409518225" />
-      <entry key="M15" value="8.755568133949582" />
-      <entry key="M30" value="10.187577726241177" />
-      <entry key="H1" value="11.03933098174614" />
-      <entry key="H2" value="11.505068967113552" />
-      <entry key="H4" value="11.748754266579203" />
-      <entry key="D1" value="11.957589143269477" />
-      <entry key="W1" value="11.993928012438463" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.2975863761641191E-239" />
+      <entry key="S5" value="4.296074474103343E-96" />
+      <entry key="S10" value="3.9680119083395073E-48" />
+      <entry key="S30" value="4.456718238486564E-16" />
+      <entry key="S60" value="4.77513888129231E-8" />
+      <entry key="M2" value="5.402016365930793E-4" />
+      <entry key="M5" value="0.18127286476546564" />
+      <entry key="M10" value="1.4064972029652851" />
+      <entry key="M15" value="2.84042847235979" />
+      <entry key="M30" value="5.802574136345631" />
+      <entry key="H1" value="8.331393285299338" />
+      <entry key="H2" value="9.994858891092889" />
+      <entry key="H4" value="10.950540119786245" />
+      <entry key="D1" value="11.818188533525575" />
+      <entry key="W1" value="11.973852594381434" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.129333859485771E-12" />
-      <entry key="MS500" value="0.006053661156637258" />
-      <entry key="S2" value="0.3022847217009108" />
-      <entry key="S5" value="0.930942357410085" />
-      <entry key="S10" value="1.65130481958609" />
-      <entry key="S30" value="3.0129983052269855" />
-      <entry key="S60" value="4.521951917606076" />
-      <entry key="M2" value="8.091334807268126" />
-      <entry key="M5" value="20.614605498360504" />
-      <entry key="M10" value="34.707630494487425" />
-      <entry key="M15" value="42.538561529922966" />
-      <entry key="M30" value="52.9615636026375" />
-      <entry key="H1" value="59.44924916293666" />
-      <entry key="H2" value="63.08010938719084" />
-      <entry key="H4" value="65.00235071410481" />
-      <entry key="D1" value="66.66168201571035" />
-      <entry key="W1" value="66.95153532643624" />
+      <entry key="MS100" value="7.492383566628868E-8" />
+      <entry key="MS500" value="0.037577164028068044" />
+      <entry key="S2" value="0.44028207048067625" />
+      <entry key="S5" value="0.7202651468298047" />
+      <entry key="S10" value="0.848684362310161" />
+      <entry key="S30" value="0.9467792546994721" />
+      <entry key="S60" value="0.9730261487447707" />
+      <entry key="M2" value="0.9885022148592891" />
+      <entry key="M5" value="1.7393009078852408" />
+      <entry key="M10" value="7.612737145305731" />
+      <entry key="M15" value="15.142866168735207" />
+      <entry key="M30" value="31.751604472804306" />
+      <entry key="H1" value="46.63211550290102" />
+      <entry key="H2" value="56.67499652214834" />
+      <entry key="H4" value="62.521536281509206" />
+      <entry key="D1" value="67.87348979039281" />
+      <entry key="W1" value="68.83788505401621" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -164,22 +175,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.BunnyBots 2026 Mini Bot [build].executor": "Run",
-    "Gradle.BunnyBots 2026 Mini Bot [deploy].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "MiniBotA",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.BunnyBots 2026 Mini Bot [build].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.BunnyBots 2026 Mini Bot [deploy].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;MiniBotA&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/Milo/Downloads/Coding/Robotics/BunnyBots 2026 Mini Bot&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
