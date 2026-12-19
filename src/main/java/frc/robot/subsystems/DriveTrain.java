@@ -25,7 +25,7 @@ public class DriveTrain extends SubsystemBase {
 
         return Commands.run(() -> {
             double speed = forward.getAsDouble();
-            double rotation = turn.getAsDouble();
+            double rotation = -turn.getAsDouble();
 
             if (Math.abs(speed) < 0.1) speed = 0;
             if (Math.abs(rotation) < 0.1) rotation = 0;

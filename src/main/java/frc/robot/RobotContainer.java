@@ -8,6 +8,7 @@ import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import edu.wpi.first.wpilibj2.command.button.Trigger;
 import frc.robot.subsystems.Elevator;
+import frc.robot.subsystems.Grabber;
 
 /**
  * This class is where the bulk of the robot should be declared. Since Command-based is a
@@ -19,6 +20,7 @@ public class RobotContainer {
   // The robot's subsystems and commands are defined here...
   private final DriveTrain driveTrain = new DriveTrain();
   private final Elevator elevator = new Elevator();
+  private final Grabber grabber = new Grabber();
 
   // Replace with CommandPS4Controller or CommandJoystick if needed
   private final CommandXboxController controller =
@@ -47,8 +49,12 @@ public class RobotContainer {
     // Schedule `ExampleCommand` when `exampleCondition` changes to `true`
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling on release.
-    elevator.setDefaultCommand(elevator.doStuff(copilotcontroller::getLeftY));
-    driveTrain.setDefaultCommand(driveTrain.Drive(controller::getRightY, controller::getLeftX));
+    //elevator.setDefaultCommand(elevator.doStuff(copilotcontroller::getLeftY));
+    controller.povUp().whileTrue(elevator.moveUp());
+    controller.povDown().whileTrue(elevator.moveDown());
+    controller.x().whileTrue(grabber.grab());
+    controller.b().whileTrue(grabber.letGo());
+    driveTrain.setDefaultCommand(driveTrain.Drive(controller::getLeftY, controller::getRightX));
 
   }
 

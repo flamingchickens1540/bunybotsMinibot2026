@@ -14,22 +14,22 @@ public class Grabber extends SubsystemBase {
 
     public Command grab() {
         return Commands.run(() -> {
-                    grabber.set(.25);
+                    grabber.set(1);
                 }, this)
                 .finallyDo(() -> grabber.set(.08));
 
     }
     public Command letGo() {
         return Commands.run(() -> {
-                    grabber.set(-.25);
+                    grabber.set(-1);
                 }, this)
                 .finallyDo(() -> grabber.set(0));
     }
     public Grabber() {
         SparkBaseConfig config = new SparkMaxConfig();
-        config.smartCurrentLimit(4);
+        config.smartCurrentLimit(25);
         config.idleMode(SparkBaseConfig.IdleMode.kBrake);
-        grabber.configure(config, ResetMode.kNoResetSafeParameters, PersistMode.kNoPersistParameters);
+        grabber.configure(config, ResetMode.kNoResetSafeParameters, PersistMode.kPersistParameters);
     }
 
 }
