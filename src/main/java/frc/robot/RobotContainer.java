@@ -45,10 +45,10 @@ public class RobotContainer {
    * joysticks}.
    */
   private void configureBindings() {
-    driveTrain.setDefaultCommand(driveTrain.drive(controller::getLeftY, controller::getRightX));
-    arm.setDefaultCommand(arm.doStuff(copilotController::getLeftY));
-    copilotController.leftBumper().whileTrue(grabber.grab());
-    copilotController.rightBumper().whileTrue(grabber.letGo());
+    driveTrain.setDefaultCommand(driveTrain.drive(controller::getLeftY, controller::getLeftX));
+    arm.setDefaultCommand(arm.doStuff(controller::getRightY));
+    controller.leftBumper().whileTrue(grabber.grab());
+    controller.rightBumper().whileTrue(grabber.letGo());
     // Schedule `exampleMethodCommand` when the Xbox controller's B button is pressed,
     // cancelling o
   }
